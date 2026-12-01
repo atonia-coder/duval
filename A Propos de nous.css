@@ -1,0 +1,38 @@
+body {
+    background-image: url(./1783776108480.Screenshot_20260710-180131.png);
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+}
+
+header {
+    text-align: center;
+    color: #8b1e1e;
+    margin-bottom: 20px;
+    font-size: 32px;
+
+}
+
+.apropos {
+    width: 60%;
+    margin: 80px auto;
+    padding: 25px;
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.apropos p {
+    text-align: justify;
+    line-height: 1.8;
+    font-size: 18px;
+}
+
+.part p {
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: bold;
+    font-size: 22px;
+    color: white;
+}

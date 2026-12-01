@@ -1,0 +1,72 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: segoe UI, Arial, Helvetica, sans-serif;
+    color: #fff;
+}
+
+body {
+    background-image: url(./9bc2037910edbc44583ee014de50f7d5\ \(1\).jpg);
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    padding: 40px 20px;
+
+}
+
+header {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+header h1 {
+    font-size: 2.3rem;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6);
+}
+
+header p {
+    font-size: 1.1rem;
+    color: #f0f4f8;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.6);
+}
+
+section {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.section-card {
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 10px;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    border-top: 4px solid #2b6cb0;
+    transition: transform 0.3s ease;
+    margin-top: 50%;
+}
+
+.section-card:hover {
+    transform: translate(-5px);
+}
+
+.section-icon {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.section-card h2 {
+    font-size: 1.25rem;
+    color: #1a365d;
+    margin-bottom: 1.5;
+}
+
+.section-card p {
+    color: #334155;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
